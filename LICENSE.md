@@ -1,4 +1,4 @@
-
+elite Addon for Notion for macOS - auto-sync and widgets is the best Notion for macOS addon, featuring auto-sync and widgets. Safe, efficient, and optimized for macOS users.
 
 
 
